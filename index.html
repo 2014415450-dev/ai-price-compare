@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全网AI会员真实比价</title>
+<meta name="description" content="聚合多家 AI 会员比价来源的公开报价：Gemini、GPT、Claude、Grok、Cursor、Codex、接码、虚拟卡等，含价格、库存、店铺与购买链接。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>全网AI会员真实比价</h1>
+    <p class="sub">聚合 10 家比价来源的公开报价 · 非官方渠道，下单前请核对交付方式与质保</p>
+    <div class="stats" id="stats"></div>
+    <div class="toolbar">
+      <input id="q" type="search" placeholder="搜索商品、店铺，如 Gemini Pro / 代充 / 学生" autocomplete="off">
+      <select id="source"><option value="">全部来源</option></select>
+      <select id="sort">
+        <option value="rec">推荐排序</option>
+        <option value="price-asc">价格从低到高</option>
+        <option value="price-desc">价格从高到低</option>
+        <option value="stock-desc">库存从多到少</option>
+      </select>
+      <label class="chk"><input type="checkbox" id="instock" checked> 只看有货</label>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="chips" id="topCats" aria-label="一级分类"></nav>
+  <nav class="chips sub" id="subCats" aria-label="二级分类"></nav>
+  <section id="studentCard" class="student-card" hidden>
+    <h2>Gemini 学生优惠（官方）</h2>
+    <p>美国合格大学生可免费一年 <b>Google AI Pro</b>，美国以外 140 多个市场的学生可免费一年 <b>Google AI Plus</b>，均需在 <b>2026-12-31</b> 前用个人 Google 账号经 SheerID 验证兑换，并绑定支付方式。中国大陆不在适用范围内，香港、澳门被明确排除。</p>
+    <p><a href="https://one.google.com/ai-student" target="_blank" rel="noopener noreferrer">官方入口 one.google.com/ai-student ↗</a></p>
+    <p class="warn">下方带「学生」字样的商家商品多为代认证 / 学生优惠成品号，可能违反 Google 条款，有掉订阅、封号、账号被找回风险。不要把账号密码、验证码、证件交给商家。</p>
+  </section>
+  <p class="result-line" id="resultLine"></p>
+  <section class="grid" id="grid"></section>
+  <div class="pager">
+    <button id="prev">上一页</button><span id="pageInfo"></span><button id="next">下一页</button>
+  </div>
+  <section class="sources">
+    <h2>数据来源</h2>
+    <div id="sourceList" class="source-list"></div>
+    <h2>其他比价网站目录</h2>
+    <ul class="dir">
+      <li><a href="https://shuita.xyz" target="_blank" rel="noopener noreferrer">水獭比价 shuita.xyz</a>：含手续费到手价，未接入商品级数据</li>
+      <li><a href="https://openprice.club" target="_blank" rel="noopener noreferrer">OpenPrice openprice.club</a>：与 AI价网同源，不重复计数</li>
+      <li><a href="https://9aib.com" target="_blank" rel="noopener noreferrer">就爱比 9AIB</a>、<a href="https://aipricedb.com" target="_blank" rel="noopener noreferrer">AIPricedb</a>、<a href="https://daichongbijia.com" target="_blank" rel="noopener noreferrer">权益比价</a>、<a href="https://pickaiplan.com" target="_blank" rel="noopener noreferrer">PickAIPlan</a>、<a href="https://aipricegood.com" target="_blank" rel="noopener noreferrer">AI Price Good</a>：抓不到商品级公开数据，仅作目录</li>
+    </ul>
+    <p class="warn">风险提示：本站只聚合公开报价，不参与交易。成品号、代充、拼车、代认证等非官方渠道可能违反平台条款，存在掉订阅、封号、账号找回与资金风险；低价常对应短质保、拼车或非标准规格，下单前务必看清交付方式、质保时长与库存，不要向商家提供账号密码和验证码。</p>
+  </section>
+</main>
+<footer class="wrap foot">数据为公开报价快照，价格与库存以店铺页面为准。</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
