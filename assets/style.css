@@ -1,0 +1,38 @@
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0f1115;color:#e8eaed}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+.top{background:linear-gradient(135deg,#16202e,#0f1115);border-bottom:1px solid #232a35;padding:26px 0 18px}
+h1{margin:0 0 6px;font-size:30px}.sub{margin:0 0 16px;color:#9aa4b2}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}
+.stat{background:#171c24;border:1px solid #232a35;border-radius:12px;padding:12px 14px}
+.stat b{display:block;font-size:22px}.stat span{color:#9aa4b2;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap}
+.toolbar input[type=search]{flex:1 1 260px;min-width:0}
+.toolbar input,.toolbar select{background:#171c24;color:#e8eaed;border:1px solid #2b3442;border-radius:10px;padding:10px 12px;font-size:15px}
+.chk{display:flex;align-items:center;gap:6px;color:#c6cdd8}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 0}
+.chips.sub{margin-top:10px}
+.chip{background:#171c24;border:1px solid #2b3442;color:#e8eaed;border-radius:999px;padding:8px 14px;cursor:pointer;font-size:14px}
+.chip small{color:#8fd18f;margin-left:6px}.chip .cnt{color:#9aa4b2}
+.chip.on{background:#1f6f43;border-color:#1f6f43;color:#fff}.chip.on small,.chip.on .cnt{color:#d6f2df}
+.student-card{margin-top:16px;background:#17251c;border:1px solid #245c38;border-radius:14px;padding:16px 18px}
+.student-card a{color:#8fd18f}.warn{color:#f0b429}
+.result-line{color:#9aa4b2;margin:16px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.card{background:#171c24;border:1px solid #232a35;border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card h3{margin:0;font-size:15px;line-height:1.45;word-break:break-word}
+.badges{display:flex;gap:6px;flex-wrap:wrap}
+.badge{font-size:12px;background:#232a35;color:#c6cdd8;border-radius:999px;padding:2px 9px}
+.badge.src{background:#1d2f4d;color:#a9c6f5}.badge.risk{background:#4d341d;color:#f5c98a}
+.price{font-size:24px;font-weight:700;color:#8fd18f}.price small{font-size:13px;color:#9aa4b2;font-weight:400}
+.meta{color:#9aa4b2;font-size:13px;line-height:1.6;word-break:break-word}
+.buy{margin-top:auto;text-align:center;background:#1f9d55;color:#fff;text-decoration:none;border-radius:10px;padding:10px;font-weight:600}
+.buy.off{background:#2b3442;color:#9aa4b2;pointer-events:none}
+.pager{display:flex;gap:14px;align-items:center;justify-content:center;margin:22px 0}
+.pager button{background:#171c24;color:#e8eaed;border:1px solid #2b3442;border-radius:10px;padding:9px 18px;cursor:pointer}
+.pager button:disabled{opacity:.4;cursor:default}
+.sources{border-top:1px solid #232a35;padding:8px 0 26px;color:#c6cdd8}
+.source-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.source-item{background:#171c24;border:1px solid #232a35;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.6}
+.source-item a{color:#a9c6f5}.dir a{color:#a9c6f5}
+.foot{color:#9aa4b2;padding:0 16px 30px;font-size:13px}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}h1{font-size:24px}.grid{grid-template-columns:1fr}}
